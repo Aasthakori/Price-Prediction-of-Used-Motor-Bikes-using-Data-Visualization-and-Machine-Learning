@@ -1,1 +1,1 @@
-# Price-Prediction-of-Used-Motor-Bikes-using-Data-Visualization-and-Machine-Learning
+Built a model to predict the prices of used motorbikes using machine learning algorithms and data visualization, analyzing a detailed dataset to estimate second- hand bike prices, taking into account various infuential factors.
